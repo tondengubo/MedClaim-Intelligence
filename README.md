@@ -104,7 +104,7 @@ Rule-based detection is recommended as the primary screening approach for this s
 
 ### Executive Forensic Overview
 
-![Executive Overview](images/executive_overview.png)
+![Executive Overview](images/executive_summary.png)
 
 ### Provider Risk and Investigation
 

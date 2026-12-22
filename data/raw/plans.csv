@@ -1,0 +1,6 @@
+plan_id,plan_name,monthly_premium_usd,annual_limit_usd
+PLN001,Basic,25,2500
+PLN002,Standard,50,5000
+PLN003,Enhanced,85,10000
+PLN004,Premium,130,20000
+PLN005,Executive,200,50000

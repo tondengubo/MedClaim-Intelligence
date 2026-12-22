@@ -1,0 +1,6 @@
+detection_rule,flagged_claims,flagged_rate_pct,total_billed,total_paid
+flag_post_termination,100,0.5,5875.72,3940.99
+flag_duplicate,300,1.5,19502.06,15197.57
+flag_excessive_billing,132,0.66,19932.98,15441.64
+flag_abnormal_billing,1009,5.04,94356.85,73706.87
+flag_unusual_frequency,0,0.0,0.0,0.0

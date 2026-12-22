@@ -1,0 +1,21 @@
+procedure_code,provider_type,procedure_name,approved_tariff_usd
+PROC001,Clinic,General consultation,25
+PROC002,Clinic,Follow-up consultation,18
+PROC003,Clinic,Wound dressing,15
+PROC004,Clinic,Minor procedure,45
+PROC005,Hospital,Inpatient day,180
+PROC006,Hospital,Emergency visit,75
+PROC007,Hospital,Minor surgery,450
+PROC008,Hospital,Imaging,95
+PROC009,Pharmacy,Generic medication,12
+PROC010,Pharmacy,Chronic medication,35
+PROC011,Pharmacy,Antibiotic course,18
+PROC012,Pharmacy,Specialty medication,90
+PROC013,Laboratory,Full blood count,20
+PROC014,Laboratory,Liver function test,35
+PROC015,Laboratory,Urinalysis,12
+PROC016,Laboratory,Blood glucose test,10
+PROC017,Specialist,Specialist consultation,65
+PROC018,Specialist,Cardiac assessment,120
+PROC019,Specialist,Physiotherapy,40
+PROC020,Specialist,Ultrasound,80

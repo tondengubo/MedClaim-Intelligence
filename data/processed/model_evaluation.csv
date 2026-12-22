@@ -1,0 +1,4 @@
+model,flagged_claims,precision,recall,f1_score
+Rule_based,1505,0.3395,0.8517,0.4855
+Isolation Forest,600,0.19,0.19,0.19
+Hybrid,1938,0.2642,0.8533,0.4035
